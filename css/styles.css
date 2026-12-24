@@ -1,0 +1,52 @@
+body {
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(210, 210, 210);
+}
+
+.game-rect {
+    position: relative;
+    width: 1000px;
+    height: 200px;
+    border: 1px solid #debdb4;
+    /* background-color: bisque; */
+    background-image: url("../images/background.png");
+    animation: passThrough 20s linear infinite;
+}
+
+@keyframes passThrough {
+  0% {
+    background-position: 1000px 0;
+  }
+  100% {
+    background-position: -1000px 0;
+  }
+}
+
+.hero {
+    position: absolute;
+    top: 106px;
+    left: 60px;
+    width: 35px;
+    height: 60px;
+    background-color: rgb(84, 84, 84);
+}
+
+.obstacle {
+  position: absolute;
+  background-color: rgb(237, 50, 50);
+  /* top: 126px;
+  left: 860px;
+  width: 70px;
+  height: 40px; */
+}
+
+.rock {
+  /**/
+}
+
+.cactus {
+  /**/
+}
