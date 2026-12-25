@@ -11,6 +11,8 @@
 
 ![](./images/dinozavrik-proto.png)
 
+Сайт: [https://ilyachalov.github.io/dinozavrik/](https://ilyachalov.github.io/dinozavrik/)
+
 ## Инструменты и технологии, которые использовались
 
 * HTML
