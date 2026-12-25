@@ -13,7 +13,7 @@ body {
     border: 1px solid #debdb4;
     /* background-color: bisque; */
     background-image: url("../images/background.png");
-    animation: passThrough 20s linear infinite;
+    animation: passThrough 30s linear infinite;
 }
 
 @keyframes passThrough {
@@ -36,17 +36,28 @@ body {
 
 .obstacle {
   position: absolute;
-  background-color: rgb(237, 50, 50);
-  top: 126px;
-  left: 860px;
-  width: 70px;
-  height: 40px;
+  bottom: 34px; /* отступ снизу от родительского элемента */
+  animation: obstacleMove 10s linear forwards;
+}
+
+@keyframes obstacleMove {
+    from {
+        right: 0px;
+    }
+
+    to {
+        right: 1000px;
+    }
 }
 
 .rock {
-  /**/
+  width: 20px;
+  height: 60px;
+  background-color: rgb(168, 36, 36);
 }
 
 .cactus {
-  /**/
+  width: 70px;
+  height: 40px;
+  background-color: rgb(233, 106, 106);
 }
