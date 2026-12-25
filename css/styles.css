@@ -37,10 +37,10 @@ body {
 .obstacle {
   position: absolute;
   background-color: rgb(237, 50, 50);
-  /* top: 126px;
+  top: 126px;
   left: 860px;
   width: 70px;
-  height: 40px; */
+  height: 40px;
 }
 
 .rock {
